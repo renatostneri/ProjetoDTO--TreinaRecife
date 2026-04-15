@@ -7,7 +7,7 @@ Welcome to the VS Code Java world. Here is a guideline to help you get started t
 
 
 - `src`: the folder to maintain sources
-- `bin`: binary executables
+
 
 Meanwhile, the compiled output files will be generated in the `bin` folder by default.
 
